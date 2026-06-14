@@ -10,7 +10,7 @@
   "description": "Node.js/TypeScript bindings for the ComputerUse Rust library (via napi-rs)",
   "devDependencies": {
     "@napi-rs/cli": "^2.18.4",
-    "esbuild": "^0.25.11"
+    "esbuild": "^0.28.1"
   },
   "engines": {
     "node": ">= 10"
