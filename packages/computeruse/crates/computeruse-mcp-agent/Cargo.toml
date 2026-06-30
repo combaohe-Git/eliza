@@ -63,7 +63,7 @@ ignore = "0.4"  # Same crate ripgrep uses - respects .gitignore, skips node_modu
 
 # OpenTelemetry dependencies (optional, behind 'telemetry' feature)
 opentelemetry = { version = "0.27", optional = true }
-opentelemetry_sdk = { version = "0.27", features = ["rt-tokio", "logs"], optional = true }
+opentelemetry_sdk = { version = "0.32", features = ["rt-tokio", "logs"], optional = true }
 opentelemetry-otlp = { version = "0.27", features = ["http-proto", "reqwest-client", "logs"], optional = true }
 opentelemetry-semantic-conventions = { version = "0.27", optional = true }
 opentelemetry-appender-tracing = { version = "0.27", optional = true }
